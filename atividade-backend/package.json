@@ -1,0 +1,24 @@
+{
+  "name": "atividade-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+       "start": "node src/index.js",
+       "dev": "node --watch src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pedro-WB/Atividade-DW/atividade-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pedro-WB/Atividades-DW/atividade-backend/issues"
+  },
+  "homepage": "https://github.com/Pedro-WB/Atividades-DW/atividade-backend#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
